@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Downloads / large files
+下载app/
+*.msi
+*.exe
+
+# Claude local settings
+.claude/settings.local.json
